@@ -1,0 +1,22 @@
+G04 DipTrace 5.1.0.3*
+G04 BoardOutline.gbr*
+%MOIN*%
+G04 #@! TF.FileFunction,Profile*
+G04 #@! TF.Part,Single*
+%ADD10C,0.005*%
+%FSLAX26Y26*%
+G04*
+G70*
+G90*
+G75*
+G01*
+G04 BoardOutline*
+%LPD*%
+X-1725000Y2300000D2*
+D10*
+X300000D1*
+Y1200000D1*
+X-1450000D1*
+X-1725000Y1475000D1*
+Y2300000D1*
+M02*
